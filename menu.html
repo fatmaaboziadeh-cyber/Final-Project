@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>قائمة الطعام | عالطريق</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <img class="logo" src="image/logo.png.png" alt="شعار عالطريق">
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false"
+            aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="restaurants.html">المطاعم</a></li>
+                <li><a href="menu.html" class="active">قائمة الطعام</a></li>
+                <li><a href="checkout.html">إتمام الطلب</a></li>
+                <li><a href="menu.html" class="btn">اطلب الآن</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <section class="menu-section">
+
+            <!-- عنوان الصفحة -->
+            <div class="menu-heading">
+
+                <h1>قائمة الطعام</h1>
+
+                <p>
+                    اكتشف أشهى الوجبات من مطاعمنا
+                </p>
+
+            </div>
+
+            <!-- الوجبات المقترحة -->
+            <div class="menu-list-heading">
+
+                <h2>وجبات ننصحك بتجربتها</h2>
+
+                <p>
+                    اختر من مجموعة متنوعة من مطاعمنا
+                </p>
+
+            </div>
+
+            <!-- الوجبات الست المقترحة -->
+            <div class="menu-grid" id="featuredMeals">
+
+                <!-- الوجبة الأولى -->
+                <article class="menu-card">
+
+                    <img src="image/Syrian Chicken Shawarma.jpeg" alt="شاورما سوري">
+
+                    <div class="menu-info">
+
+                        <h3>شاورما سوري</h3>
+
+                        <p class="restaurant-name">مطعم الشيف وريف</p>
+
+                        <span class="menu-price">$30.00</span>
+
+                        <button type="button" class="btn add-meal-btn" data-name="شاورما سوري" data-price="30"
+                            data-restaurant="مطعم الشيف وريف">
+                            أضف إلى السلة
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- الوجبة الثانية -->
+                <article class="menu-card">
+
+                    <img src="image/Traditional Mansaf.jpeg" alt="منسف بلدي">
+
+                    <div class="menu-info">
+
+                        <h3>منسف بلدي</h3>
+
+                        <p class="restaurant-name">مطعم أحمد علي</p>
+
+                        <span class="menu-price">$50.00</span>
+
+                        <button type="button" class="btn add-meal-btn" data-name="منسف بلدي" data-price="50"
+                            data-restaurant="مطعم أحمد علي">
+                            أضف إلى السلة
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- الوجبة الثالثة -->
+                <article class="menu-card">
+
+                    <img src="image/Vegetable Pizza.jpeg" alt="بيتزا خضار">
+
+                    <div class="menu-info">
+
+                        <h3>بيتزا خضار</h3>
+
+                        <p class="restaurant-name">مطعم الطابون</p>
+
+                        <span class="menu-price">$15.00</span>
+
+                        <button type="button" class="btn add-meal-btn" data-name="بيتزا خضار" data-price="15"
+                            data-restaurant="مطعم الطابون">
+                            أضف إلى السلة
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- الوجبة الرابعة -->
+                <article class="menu-card">
+
+                    <img src="image/Classic Burger.jpeg" alt="برجر كلاسيك">
+
+                    <div class="menu-info">
+
+                        <h3>برجر كلاسيك</h3>
+
+                        <p class="restaurant-name">مطعم التاج</p>
+
+                        <span class="menu-price">$20.00</span>
+
+                        <button type="button" class="btn add-meal-btn" data-name="برجر كلاسيك" data-price="20"
+                            data-restaurant="مطعم التاج">
+                            أضف إلى السلة
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- الوجبة الخامسة -->
+                <article class="menu-card">
+
+                    <img src="image/Syrian Kunafa.jpeg" alt="كنافة سورية">
+
+                    <div class="menu-info">
+
+                        <h3>كنافة سورية</h3>
+
+                        <p class="restaurant-name">مطعم الشيف وريف</p>
+
+                        <span class="menu-price">$25.00</span>
+
+                        <button type="button" class="btn add-meal-btn" data-name="كنافة سورية" data-price="25"
+                            data-restaurant="مطعم الشيف وريف">
+                            أضف إلى السلة
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- الوجبة السادسة -->
+                <article class="menu-card">
+
+                    <img src="image/Fresh Strawberry Juice.jpeg" alt="عصير فراولة">
+
+                    <div class="menu-info">
+
+                        <h3>عصير فراولة</h3>
+
+                        <p class="restaurant-name">مطعم أحمد علي</p>
+
+                        <span class="menu-price">$15.00</span>
+
+                        <button type="button" class="btn add-meal-btn" data-name="عصير فراولة" data-price="15"
+                            data-restaurant="مطعم أحمد علي">
+                            أضف إلى السلة
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- اختيار المطعم -->
+            <div class="restaurant-filter">
+
+                <h2>تصفح جميع وجبات المطاعم</h2>
+
+                <label for="restaurantSelect">
+                    اختر المطعم:
+                </label>
+
+                <select id="restaurantSelect">
+
+                    <option value="" selected disabled>اختاري المطعم</option>
+
+                    <option value="all">جميع المطاعم</option>
+
+                    <option value="chef">مطعم الشيف وريف</option>
+
+                    <option value="ahmed">مطعم أحمد علي</option>
+
+                    <option value="taboon">مطعم الطابون</option>
+
+                    <option value="altaj">مطعم التاج</option>
+
+                </select>
+
+            </div>
+
+            <!-- شعار المطعم المختار -->
+            <div id="restaurantLogo" class="restaurant-logo" hidden>
+
+                <img id="selectedRestaurantLogo" src="" alt="شعار المطعم المختار">
+
+            </div>
+
+            <!-- وجبات المطعم المختار -->
+            <div class="menu-grid" id="menuGrid"></div>
+
+            <!-- رسالة عدم وجود وجبات -->
+            <p id="noMeals" class="menu-message" hidden>
+                لا توجد وجبات متاحة حالياً.
+            </p>
+
+            <!-- الانتقال إلى السلة -->
+            <div class="menu-cart-link">
+
+                <a href="checkout.html" class="btn">
+                    الانتقال إلى سلة المشتريات
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <span class="footer-brand">عالطريق</span>
+
+        <p>توصيل سريع لأشهى الوجبات لباب بيتك</p>
+
+        <p>2026 &copy; جميع الحقوق محفوظة</p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>المطاعم | عالطريق</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <img class="logo" src="image/logo.png.png" alt="شعار عالطريق">
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false"
+            aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="restaurants.html" class="active">المطاعم</a></li>
+                <li><a href="menu.html">قائمة الطعام</a></li>
+                <li><a href="checkout.html">إتمام الطلب</a></li>
+                <li><a href="menu.html" class="btn">اطلب الآن</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- عنوان الصفحة -->
+        <section class="restaurants-hero">
+
+            <h1>اكتشف أفضل المطاعم</h1>
+
+            <p>
+                اختر مطعمك المفضل واستمتع بأشهى الوجبات
+                التي تصلك حتى باب منزلك.
+            </p>
+
+        </section>
+
+        <!-- البحث والتصنيف -->
+        <section class="restaurant-search">
+
+            <input type="search" id="restaurantSearch" placeholder="ابحث عن مطعم..." aria-label="البحث عن مطعم">
+
+            <div class="restaurant-filters">
+
+                <button type="button" class="filter-btn active" data-category="all">
+                    الكل
+                </button>
+
+                <button type="button" class="filter-btn" data-category="مشويات">
+                    مشويات
+                </button>
+
+                <button type="button" class="filter-btn" data-category="شرقي">
+                    مأكولات شرقية
+                </button>
+
+                <button type="button" class="filter-btn" data-category="بيتزا">
+                    بيتزا
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- المطاعم -->
+        <section class="restaurants-section">
+
+            <h2>مطاعمنا المميزة</h2>
+
+            <div class="restaurants-grid" id="restaurantsGrid">
+
+                <!-- مطعم الشيف وريف -->
+                <article class="restaurant-card" data-category="مشويات">
+
+                    <img src="image/chef-warif.png" alt="مطعم الشيف وريف">
+
+                    <div class="restaurant-info">
+
+                        <h3>مطعم الشيف وريف</h3>
+
+                        <p>
+                            نكهات سورية وفلسطينية وأطباق مميزة.
+                        </p>
+
+                        <span>مشويات</span>
+
+                        <a href="menu.html?restaurant=chef" class="btn" data-restaurant="chef">
+                            عرض الوجبات
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- مطعم أحمد علي -->
+                <article class="restaurant-card" data-category="شرقي">
+
+                    <img src="image/ahmed-ali.png" alt="مطعم أحمد علي">
+
+                    <div class="restaurant-info">
+
+                        <h3>مطعم أحمد علي</h3>
+
+                        <p>
+                            أطباق شرقية ومأكولات تقليدية.
+                        </p>
+
+                        <span>مأكولات شرقية</span>
+
+                        <a href="menu.html?restaurant=ahmed" class="btn" data-restaurant="ahmed">
+                            عرض الوجبات
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- مطعم الطابون -->
+                <article class="restaurant-card" data-category="بيتزا">
+
+                    <img src="image/taboon.png" alt="مطعم الطابون">
+
+                    <div class="restaurant-info">
+
+                        <h3>مطعم الطابون</h3>
+
+                        <p>
+                            بيتزا ومأكولات شهية.
+                        </p>
+
+                        <span>بيتزا</span>
+
+                        <a href="menu.html?restaurant=taboon" class="btn" data-restaurant="taboon">
+                            عرض الوجبات
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- مطعم التاج -->
+                <article class="restaurant-card" data-category="شرقي">
+
+                    <img src="image/altaj.png" alt="مطعم التاج">
+
+                    <div class="restaurant-info">
+
+                        <h3>مطعم التاج</h3>
+
+                        <p>
+                            أطباق متنوعة ووجبات شهية.
+                        </p>
+
+                        <span>مأكولات شرقية</span>
+
+                        <a href="menu.html?restaurant=altaj" class="btn" data-restaurant="altaj">
+                            عرض الوجبات
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p id="noRestaurants" hidden>
+                لا توجد مطاعم تطابق بحثك.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <span class="footer-brand">عالطريق</span>
+
+        <p>توصيل سريع لأشهى الوجبات لباب بيتك</p>
+
+        <p>2026 &copy; جميع الحقوق محفوظة</p>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>إتمام الطلب | عالطريق</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+
+        <img class="logo" src="image/logo.png.png" alt="شعار عالطريق">
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة"
+            aria-expanded="false" aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav id="mainNav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="restaurants.html">المطاعم</a></li>
+                <li><a href="menu.html">قائمة الطعام</a></li>
+                <li><a href="checkout.html" class="active">إتمام الطلب</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Main -->
+    <main>
+
+        <!-- عنوان الصفحة -->
+        <section class="restaurants-hero">
+
+            <h1>إتمام الطلب</h1>
+
+            <p>
+                راجع طلبك وأدخل بياناتك لإتمام عملية الشراء.
+            </p>
+
+        </section>
+
+        <!-- محتويات السلة -->
+        <section class="checkout-container">
+
+            <!-- سلة المشتريات -->
+            <div class="cart-section">
+
+                <h2>سلة المشتريات</h2>
+
+                <div id="cartItems">
+
+                    <p class="cart-empty">
+                        سلة المشتريات فارغة حالياً.
+                    </p>
+
+                </div>
+
+                <div class="cart-total">
+
+                    <span>المجموع الكلي:</span>
+
+                    <strong id="cartTotal">$0.00</strong>
+
+                </div>
+
+            </div>
+
+            <!-- بيانات العميل -->
+            <div class="customer-section">
+
+                <h2>بيانات العميل</h2>
+
+                <form id="checkoutForm">
+
+                    <label for="customerName">الاسم الكامل</label>
+
+                    <input type="text" id="customerName" name="customerName"
+                        placeholder="أدخل اسمك الكامل" required>
+
+                    <label for="customerPhone">رقم الهاتف</label>
+
+                    <input type="tel" id="customerPhone" name="customerPhone"
+                        placeholder="0590000000"
+                        pattern="059[0-9]{7}"
+                        title="يجب أن يبدأ الرقم بـ 059 ويتكون من 10 أرقام"
+                        maxlength="10" required>
+
+                    <label for="customerEmail">البريد الإلكتروني</label>
+
+                    <input type="email" id="customerEmail" name="customerEmail"
+                        placeholder="example@email.com" required>
+
+                    <label for="customerAddress">عنوان التوصيل</label>
+
+                    <textarea id="customerAddress" name="customerAddress"
+                        placeholder="أدخل عنوان التوصيل بالتفصيل" required></textarea>
+
+                    <label for="orderNotes">ملاحظات إضافية</label>
+
+                    <textarea id="orderNotes" name="orderNotes"
+                        placeholder="أي ملاحظات خاصة بالطلب (اختياري)"></textarea>
+
+                    <button type="submit" class="btn">
+                        تأكيد الطلب
+                    </button>
+
+                </form>
+
+                <p id="checkoutMessage" aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+        <!-- سجل الطلبات -->
+        <section class="orders-history">
+
+            <h2>سجل طلباتي</h2>
+
+            <div class="orders-table-container">
+
+                <table class="orders-table">
+
+                    <thead>
+                        <tr>
+                            <th scope="col">رقم الطلب</th>
+                            <th scope="col">العميل</th>
+                            <th scope="col">التفاصيل</th>
+                            <th scope="col">الإجمالي</th>
+                            <th scope="col">الحالة</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ordersTableBody">
+
+                        <tr>
+                            <td colspan="5">
+                                لا توجد طلبات سابقة حالياً.
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <span class="footer-brand">عالطريق</span>
+
+        <p>توصيل سريع لأشهى الوجبات لباب بيتك</p>
+
+        <p>2026 &copy; جميع الحقوق محفوظة</p>
+
+    </footer>
+
+</body>
+
+</html>
