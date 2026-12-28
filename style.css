@@ -11,10 +11,8 @@
     --border-color: #eee2d7;
     --success-color: #238443;
     --danger-color: #c62828;
-
     --shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.12);
-
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.12);0000
     --transition: 0.3s ease;
     --container-width: 1200px;
 }
